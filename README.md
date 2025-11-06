@@ -15,7 +15,7 @@ This repository contains code and resources for the Human Robot Interface exerci
 
 ## Materials
 
-(https://fsbhr-my.sharepoint.com/:f:/g/personal/lsiktar_fsb_hr/EmFcxneBTFpIp3QbxedR9kMBgWHlvwnaBDw6DAxN-LhRvg?e=RPk77q) [LINK]
+[LINK] (https://fsbhr-my.sharepoint.com/:f:/g/personal/lsiktar_fsb_hr/EmFcxneBTFpIp3QbxedR9kMBgWHlvwnaBDw6DAxN-LhRvg?e=RPk77q) 
 
 
 
