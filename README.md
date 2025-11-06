@@ -1,4 +1,4 @@
-# Human Robot Interface – Exercises 1 & 2
+# Human Robot Interaction – Exercises 1 & 2
 
 This repository contains code and resources for the Human Robot Interface exercises 1 and 2.
 
