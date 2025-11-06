@@ -11,6 +11,11 @@ This repository contains code and resources for the Human Robot Interface exerci
 
  ```bash
  pip install -r requirements.txt
+ ```
+
+## Materials
+
+(https://fsbhr-my.sharepoint.com/:f:/g/personal/lsiktar_fsb_hr/EmFcxneBTFpIp3QbxedR9kMBgWHlvwnaBDw6DAxN-LhRvg?e=RPk77q) [LINK]
 
 
 
