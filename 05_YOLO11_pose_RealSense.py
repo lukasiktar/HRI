@@ -32,7 +32,7 @@ try:
 
         # Draw results on the frame
         annotated_frame = results[0].plot()
-
+        annotated_frame = cv2.resize(annotated_frame, (annotated_frame.shape[1]*2, annotated_frame.shape[0]*2))
         # Show the output
         cv2.imshow("YOLOv11 Pose + RealSense", annotated_frame)
 

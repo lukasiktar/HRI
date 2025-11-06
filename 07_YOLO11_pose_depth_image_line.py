@@ -104,6 +104,7 @@ try:
         #Stacking colour and depth images together
         stacked = np.hstack((color_image, depth_colormap))
         
+        stacked = cv2.resize(stacked, (int(stacked.shape[1]*1.5), int(stacked.shape[0]*1.5)))
         # Show aligned depth with keypoints
         cv2.imshow("YOLOv11 Pose on RGB and Depth", stacked)
 
